@@ -1,7 +1,7 @@
 {
   "name": "website",
   "type": "module",
-  "version": "2.0.8",
+  "version": "2.0.9",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -13,8 +13,8 @@
     "push-major": "npm version major --no-git-tag-version && git push"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.39.2",
-    "astro": "^6.3.6",
+    "@astrojs/starlight": "^0.41.7",
+    "astro": "^7.2.0",
     "sharp": "^0.34.5"
   }
 }
