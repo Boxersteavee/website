@@ -1,4 +1,4 @@
 # Website
-This is my website. It is powered by Astro, and runs on an Cloudflare. It runs at [boxersteavee.dev](https://boxersteavee.dev)
+This is my website. It is powered by Astro, and runs on an Cloudflare. It runs at [bh08.net](https://bh08.net)
 
 [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/it6o.svg)](https://uptime.betterstack.com/?utm_source=status_badge)

@@ -6,7 +6,7 @@ import pkg from './package.json';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://boxersteavee.dev',
+  site: 'https://bh08.net',
   integrations: [
     starlight({
       pagination: false,
@@ -15,13 +15,13 @@ export default defineConfig({
         Footer: './src/components/Footer.astro',
         Head: './src/components/Head.astro',
       },
-      title: 'Boxersteavee.dev',
+      title: 'bh08.net',
       lastUpdated: true,
       social: [
         { label: 'Discord', href: 'https://discord.gg/FCQMjqqydG', icon: 'discord' },
-        { label: 'GitHub', href: 'https://github.com/Boxersteavee/website', icon: 'github' },
+        { label: 'GitHub', href: 'https://github.com/bh08-net/website', icon: 'github' },
         { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ben-harris42', icon: 'linkedin' },
-        { label: 'Email', href: 'mailto:ben@boxersteavee.dev', icon: 'email' },
+        { label: 'Email', href: 'mailto:ben@bh08.net', icon: 'email' },
       ],      
       sidebar: [
         {

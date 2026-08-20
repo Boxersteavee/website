@@ -14,7 +14,7 @@ It has always been difficult to make a new post on this website, as I had to ope
 ![Screenshot of the Tina CMS "Create New Posts" Form. Including 6 fields, for the Title, Date Posted, Feature Image ID, Feature Image ID Alt Text, Description, Tags and Body.](https://cdn.boxersteavee.dev/cdn-cgi/imagedelivery/8mDeb5dj0w69F4TILSzPUQ/a651b93b-5fca-4ebe-2971-af313dfbec00/public)
 
 
-This way, I can just have a very simple form to fill out, and then Tina Cloud takes that data, puts it in a markdown file, and commits that file to [My GitHub Repository](https://github.com/Boxersteavee/website). Cloudflare Pages (see more about that below) then notices a brand-new commit, and builds the source code. The built code is uploaded to their systems, and then made accessible to [the website you're already on](https://boxersteavee.dev)
+This way, I can just have a very simple form to fill out, and then Tina Cloud takes that data, puts it in a markdown file, and commits that file to [My GitHub Repository](https://github.com/bh08-net/website). Cloudflare Pages (see more about that below) then notices a brand-new commit, and builds the source code. The built code is uploaded to their systems, and then made accessible to [the website you're already on](https://bh08.net)
 
 ### Major Upgrade #2 - Cloudflare Pages
 
@@ -28,7 +28,7 @@ Posting images on this website, or [Curious Photos](https://curiousphotos.co.uk)
 
 ### Have a look around!
 
-Have a poke around, head to [the projects page](https://boxersteavee.dev/projects) to see more of my amazing projects, and checkout [My GitHub](https://github.com/Boxersteavee) to see my other work I'm working on and have done in the past.
+Have a poke around, head to [the projects page](https://bh08.net/projects) to see more of my amazing projects, and checkout [My GitHub](https://github.com/bh08.net) to see my other work I'm working on and have done in the past.
 
 ### Update #1
 
